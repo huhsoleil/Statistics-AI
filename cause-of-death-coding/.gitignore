@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+out/
+predictions.csv
+*.safetensors
+*.bin
+*.pt
+*.onnx
+data/*
+!data/sample.csv
